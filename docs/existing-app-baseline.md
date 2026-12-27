@@ -1,5 +1,7 @@
 # Clover Motion Studio — Existing Application Baseline (`docs/existing-app-baseline.md`)
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Document Revision:** 1.0.0 (Iteration P0 Baseline Audit)  
 **Audit Date:** 2026-11-06  
 **Auditor:** Antigravity AI Engineering Team  

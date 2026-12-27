@@ -1,5 +1,7 @@
 # Laporan Implementasi Fase 3 — Design Canvas & Object Editing
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Proyek**: Clover Motion Studio (`clover.motion`)  
 **Fase**: Fase 3 (Design Canvas & Object Editing)  
 **Status**: SELESAI (Verified & Passing)  

@@ -1,5 +1,7 @@
 # Fase 5 Implementation & Acceptance Verification Report
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Clover Motion Studio (`clover.motion`)**  
 **Engineering Governance**: PRD-Clover-Motion, ADR 005, ADR 006  
 **Phase**: Fase 5 — Multi-Track Audio Engine, Clip Arranger, Waveform Cache & Master DSP Mixer  

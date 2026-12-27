@@ -1,5 +1,7 @@
 # Clover Motion Studio — Fase 10 Implementation & Verification Report
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Document ID:** `CMS-FASE10-REPORT-001`  
 **Phase:** Fase 10 — Multi-Format Export Studio, Preflight Verification, PNG Still/Sequence, MP4/WebM with Audio, Lossless Audio Mixdown, Project Bundle & Render Queue  
 **Status:** Complete & Verified  

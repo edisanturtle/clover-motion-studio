@@ -1,5 +1,7 @@
 # Clover Motion Studio — Fase 9 Implementation & Verification Report
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Document ID:** `CMS-FASE9-REPORT-001`  
 **Phase:** Fase 9 — Non-Destructive Effect Stack, Procedural Shaders, Masks/Mattes, Vector Path/Node Editing & Performance Budgeting  
 **Status:** Complete & Verified  
