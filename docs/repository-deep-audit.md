@@ -1,5 +1,7 @@
 # Clover Motion Studio — Repository Deep Audit & Capability Matrix (`docs/repository-deep-audit.md`)
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Revision:** 2.0.0 (Iteration A6 Synthesis)
 **Audit Status:** Canonical Multi-Archive Analysis (A0 through A6)
 **Evaluated Archives:** 23 Archives (29,180 Total Entries, 643.99 MB Uncompressed)

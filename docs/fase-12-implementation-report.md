@@ -1,5 +1,7 @@
 # Clover Motion Studio — Fase 12 Implementation, Hardening & Final Release Sign-Off Report
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Document ID:** `CMS-FASE12-REPORT-001`  
 **Phase:** Fase 12 — Final Hardening, Usability Persona Task Tests, Accessibility Audit, Localization, Performance Profiling, Seek/Fuzz Stress, Release Checklist & Next-Version Roadmap  
 **Status:** Complete & Golden Master Certified  

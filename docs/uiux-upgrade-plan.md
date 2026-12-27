@@ -1,5 +1,7 @@
 # Clover Motion Studio — UI/UX Master Upgrade Plan (`docs/uiux-upgrade-plan.md`)
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Document ID:** `CMS-UIUX-PLAN-001`  
 **Phase:** **Fase 0 — Baseline & Upgrade Master Plan**  
 **Status:** **Approved Architecture & Blueprint**  

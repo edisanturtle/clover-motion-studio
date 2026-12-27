@@ -1,4 +1,7 @@
 # Clover Motion Studio — Laporan Penyelesaian Fase 2
+
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Milestone:** Fase 2 — Project Core, File Format dan Asset Manager  
 **Status:** **SELESAI (100% Acceptance Criteria Terpenuhi, Automated Suite Lulus 6/6)**  
 **Dev Server:** `http://localhost:3000/` (HTTP 200 OK, Next.js 16.4.5 App Router + React 19)  

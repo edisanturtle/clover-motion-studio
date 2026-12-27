@@ -1,5 +1,7 @@
 # Clover Motion Studio — Iterasi A7 Comprehensive Audit & Quality Gate Report
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Document:** `docs/final-coverage-audit-report.md`
 **Revision:** 1.0.0 (Iteration A7 Quality Gate)
 **Date:** 2026-11-06 (Asia/Jakarta)

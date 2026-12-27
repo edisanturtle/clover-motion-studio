@@ -1,5 +1,7 @@
 # Clover Motion Studio — Architecture Decision Record (`docs/architecture-decision-record.md`)
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Status:** Draft / Approved Canonical Architecture
 **Date:** 2026-11-06
 **Deciders:** Antigravity AI Engineering Team, Product Owner

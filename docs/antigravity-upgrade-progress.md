@@ -1,5 +1,7 @@
 # Clover Motion Studio — Antigravity Upgrade Progress & Checkpoint Tracker
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **File:** `docs/antigravity-upgrade-progress.md`  
 **Current Phase:** **Fase 6 — Primary Object Workflow, VectorCraft Bézier Paths & Universal Input Hardening**  
 **Phase Status:** **COMPLETED & VERIFIED (Gate to Fase 7: OPEN / SAFE)**  

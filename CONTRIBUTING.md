@@ -1,67 +1,39 @@
 # Contributing to Clover Motion Studio
 
-Thank you for your interest in contributing to **Clover Motion Studio**! This guide covers our architecture conventions, how to add new templates, graphic primitives, and procedural audio tracks, and how to submit pull requests.
+[Bahasa Indonesia](CONTRIBUTING.id.md) · **English** · [Documentation](docs/README.md)
 
----
+## Set up
 
-## Development Setup
+```bash
+git clone https://github.com/edisanturtle/clover-motion-studio.git
+cd clover-motion-studio
+npm ci
+npm run dev
+```
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/edisanturtle/clover-motion-studio.git
-   cd clover-motion-studio
-   ```
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-3. **Start the development server**:
-   ```bash
-   npm run dev
-   ```
-4. **Verify production build before committing**:
-   ```bash
-   npm run build
-   ```
+Use Node.js 22 as in CI. Create a feature branch from main. Keep unrelated work out of the diff and do not commit local credentials, imported media, generated builds or private data.
 
----
+## Where changes belong
 
-## Architecture Guidelines
+| Change | Location |
+| --- | --- |
+| Main template | `src/constants/templateCatalog.js` (`TEMPLATE_CATALOG` → `STUDIO_TEMPLATES`) |
+| Poster layout / graphic asset | `src/constants/graphicAssets.js` (`POSTER_LAYOUT_BLUEPRINTS`, asset catalog) |
+| 3D showcase | `src/constants/animosTemplates.js` and `src/engine/animosRenderer.js` |
+| Effects | `src/constants/effectCraftEffects.js`, effect models/services and renderer |
+| Procedural audio | `src/constants/audioTracks.js` (`DEMO_TRACKS`) and `src/engine/audioEngine.js` |
+| Schema/timebase/persistence | `src/core/domain` & `src/core/services` |
+| UI interaction | `src/components` |
 
-The project follows a strict separation of concerns so human developers and AI coding agents (**Codex**, **Hermes**, etc.) can navigate and extend modules cleanly:
+Keep data catalogs declarative. Changes to project data must respect schema normalization, stable IDs, history, storage and format variants. Add or extend focused tests for new behavior. For render/output changes, verify actual output instead of relying on a preview or a filename.
 
-| Directory | Responsibility |
-| :--- | :--- |
-| `src/constants/` | Declarative catalogs (`templateCatalog.js`, `graphicAssets.js`, `audioTracks.js`, `motionPresets.js`, `fonts.js`). Pure data — no DOM or React state. |
-| `src/engine/` | Imperative rendering & Web Audio synthesis (`canvasRenderer.js`, `audioEngine.js`). Resolution-independent and framework-agnostic. |
-| `src/utils/` | Pure state builders and math/timecode utilities (`projectBuilder.js`, `timecode.js`). |
-| `src/components/layout/` | Workspace shell panels (`TopHeaderBar`, `LeftSidebar`, `CanvasViewport`, `RightInspector`, `TimelinePanel`, `BottomAudioBar`). |
-| `src/components/modals/` | Self-contained modal dialogs built on native `<dialog closedby="any">`. |
+## Check and submit
 
----
+```bash
+node --test src/core/__tests__/*.test.mjs
+npm run build
+```
 
-## Extending Clover Motion
+Run `npm run lint` as appropriate; it is not an existing CI step. Test affected interactions in a browser and record limitations. Only add media with verified usage rights. Use Conventional Commits (`feat:`, `fix:`, `refactor:`, `docs:`, `chore:`) and open a scoped pull request with a summary, test evidence and known remaining risks. Main pushes deploy GitHub Pages; don't bypass review for live changes.
 
-### 1. Adding a New Motion Template
-1. Open `src/constants/templateCatalog.js` and append a template definition to `RAW_TEMPLATES`.
-2. Specify its `category`, `purpose`, `audioTrackId`, `palette`, `defaults` (`title`, `subtitle`, `date`, `location`, `cta`, `brand`), and `scenes`.
-3. If the template uses a custom procedural background or glyph-clipped pattern, add a branch in `drawTemplateDecor()` inside `src/engine/canvasRenderer.js` and layer hydration rules in `src/utils/projectBuilder.js`.
-
-### 2. Adding a New Graphic Primitive or Template
-1. Register the graphic metadata in `GRAPHIC_TEMPLATES` or `GRAPHIC_ASSETS` inside `src/constants/graphicAssets.js`.
-2. Add the corresponding 2D Canvas drawing routine in `drawGraphicAsset()` inside `src/engine/canvasRenderer.js`.
-
-### 3. Adding a New Procedural Audio Track
-1. Open `src/constants/audioTracks.js` and add an entry to `DEMO_TRACKS` with `id`, `name`, `genre`, `group`, `bpm`, `rootFreq`, and `pattern`.
-2. Optionally map it to a use case in `RECOMMENDED_AUDIO_BY_USE`.
-
----
-
-## Commit Message Convention
-
-We follow **Conventional Commits**:
-- `feat:` — A new feature, template, graphic system, or audio track
-- `fix:` — A bug fix in rendering, audio synthesis, or UI state
-- `refactor:` — Code restructuring without changing external behavior
-- `docs:` — Documentation and README updates
-- `chore:` — Build scripts, CI workflows, or dependency updates
+See [AGENTS.md](AGENTS.md) for repository engineering guidance and [current status](docs/CURRENT-STATUS.en.md) for implementation boundaries. Keep both README language versions aligned when behavior changes.

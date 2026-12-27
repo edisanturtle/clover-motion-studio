@@ -1,5 +1,7 @@
 # Fase 8 Implementation & Acceptance Verification Report
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Clover Motion Studio (`clover.motion`)**  
 **Engineering Governance**: PRD-Clover-Motion, ADR 001–006, AGENTS.md  
 **Phase**: Fase 8 — Multi-Format Layouts, Responsive Variants & Template Engine  

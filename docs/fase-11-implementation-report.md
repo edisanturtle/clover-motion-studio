@@ -1,5 +1,7 @@
 # Clover Motion Studio — Fase 11 Implementation & Verification Report
 
+> **Catatan / Note:** Rekaman historis; status dan batasan aktual: [Indonesia](CURRENT-STATUS.md) · [English](CURRENT-STATUS.en.md). Historical record; consult the current code-grounded guide before making release claims.
+
 **Document ID:** `CMS-FASE11-REPORT-001`  
 **Phase:** Fase 11 — Format Interchange (SVG, Lottie, OTIO), Capability Mapping, Round-Trip Fixtures, Permission-Scoped Privacy Gate, Sandboxed Plugins & OS Keychain Vault  
 **Status:** Complete & Verified  
